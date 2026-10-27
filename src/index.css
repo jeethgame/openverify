@@ -1,0 +1,84 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --token-purple: #8800ff;
+  --token-purple-dark: #1300ff;
+  --token-purple-light: rgb(246, 244, 255);
+  --token-green: #1f8268;
+  --token-green-light: rgb(234, 248, 244);
+  --token-green-mint: #7dedaa;
+  --token-red: #f56687;
+  --token-red-light: rgb(254, 236, 240);
+  --token-yellow: #fdd963;
+  --token-yellow-light: rgb(255, 250, 235);
+  --token-blue: rgb(61, 161, 255);
+  --token-blue-light: rgb(235, 245, 255);
+  --token-teal: rgb(78, 204, 207);
+  --token-teal-light: rgb(230, 249, 250);
+  --token-text: #19154e;
+  --token-text-light: #5b5e76;
+}
+
+body {
+  margin: 0;
+  background-color: #f8f9fd;
+  color: #19154e;
+  font-family: 'Inter', 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom modern scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(25, 21, 78, 0.15);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(25, 21, 78, 0.25);
+}
+
+.font-heading {
+  font-family: 'Manrope', sans-serif;
+}
+
+/* Frontend Design Skill Utility Classes */
+.card-interactive {
+  transition: transform 0.22s cubic-bezier(0.4, 0, 0.2, 1),
+              box-shadow 0.22s cubic-bezier(0.4, 0, 0.2, 1),
+              border-color 0.22s ease;
+}
+
+.card-interactive:hover {
+  transform: translateY(-2px);
+  border-color: rgba(31, 130, 104, 0.3);
+  box-shadow: 0 14px 28px -12px rgba(25, 21, 78, 0.09), 0 2px 4px -1px rgba(0, 0, 0, 0.02);
+}
+
+.glass-surface {
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+/* Pulsing beacon dot */
+@keyframes statusBeacon {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.4; transform: scale(0.85); }
+}
+
+.pulse-beacon {
+  animation: statusBeacon 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
